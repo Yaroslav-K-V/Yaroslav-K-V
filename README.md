@@ -2,7 +2,7 @@
 
 Software Engineering student at Varna University of Management. I build practical tools with Python, TypeScript, and AI — agentic workflows, automation, and web apps.
 
-**Looking for:** internships and junior roles in Bulgaria / remote.
+**Looking for:** internships and junior roles 
 
 **Stack:** `Python` `JavaScript` `C#` `Supabase` `Docker` `Git` `pytest` `CI/CD`
 

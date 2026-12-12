@@ -4,21 +4,7 @@ Software Engineering student at Varna University of Management. I build practica
 
 **Looking for:** internships and junior roles in Bulgaria / remote.
 
-**Stack:** `Python` `TypeScript` `React` `Supabase` `Docker` `Git` `pytest` `Claude Code`
-
-**Currently building:**
-- **Unitra** — AI-powered desktop app that generates runnable pytest test cases from source code (AST analysis + LLM integration)
-- **PyGlow** — lightweight Python code editor with local LLM autocomplete
-
-**Tools I use daily:**
-
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactjs.org)
-[![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
-[![Claude Code](https://img.shields.io/badge/-Claude%20Code-FF6B00?style=flat-square&logo=anthropic&logoColor=white)](https://claude.ai/code)
-[![pytest](https://img.shields.io/badge/-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)](https://docs.pytest.org)
+**Stack:** `Python` `JavaScript` `C#` `Supabase` `Docker` `Git` `pytest` `CI/CD`
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Yaroslav-K-V&show_icons=true&theme=dark&hide_border=true" />
@@ -38,4 +24,3 @@ Software Engineering student at Varna University of Management. I build practica
 
 ---
 
-_Built with Python, TypeScript, and a lot of coffee._
